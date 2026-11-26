@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @sprigg4n-1.
-- My name is Roman
+- 👋 Hi, I’m @sprigg4n-1. My name is Roman.
 
 <!---
 sprigg4n-1/sprigg4n-1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
